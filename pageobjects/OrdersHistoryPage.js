@@ -1,0 +1,28 @@
+class OrdersHistoryPage {
+  constructor(page) {
+    this.page = page;
+    this.ordersTable = page.locator("tbody");
+    this.rows = page.locator("tbody tr");
+    this.orderIdDetails = page.locator(".col-text");
+  }
+
+  async searchOrderAndSelect(orderId) {
+    await this.page.locator("tbody").waitFor();
+    const rows = await this.page.locator("tbody tr");
+
+    for (let i = 0; i < (await rows.count()); ++i) {
+      const rawOrderId = await rows.nth(i).locator("th").textContent();
+
+      if (orderId.includes(rawOrderId)) {
+        await rows.nth(i).locator("button").first().click();
+        break;
+      }
+    }
+  }
+
+  async getOrderId() {
+    return await this.orderIdDetails.textContent();
+  }
+}
+
+module.exports = { OrdersHistoryPage };

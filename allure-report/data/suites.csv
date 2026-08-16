@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23822","@Web UI Controls","","2026-08-13","failed","2026-08-13","","UIBasicstest.spec.js","",""
+"","23788","@Web Browser Context-Validating Error login","","2026-08-13","failed","2026-08-13","","UIBasicstest.spec.js","",""
+"","29930","@Web Client App login for ZARA COAT 3","","2026-08-13","failed","2026-08-13","","ClientAppPO.spec.js","",""
+"","26555","@Web Popup validations","","2026-08-13","failed","2026-08-13","","MoreValidations.spec.js","",""
+"","14663","@Web visual","","2026-08-13","passed","2026-08-13","","MoreValidations.spec.js","",""
+"","29153","@Web Client App login for ADIDAS ORIGINAL","","2026-08-13","failed","2026-08-13","","ClientAppPO.spec.js","",""
